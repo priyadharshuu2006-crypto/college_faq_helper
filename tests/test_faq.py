@@ -14,7 +14,7 @@ def test_faq_is_loaded():
 
 def test_library_timings():
     assert title_for("When does the library open?") == "Library timings"
-
+ 
 
 def test_hall_ticket():
     assert title_for("How do I get my hall ticket?") == "Exam hall ticket"
