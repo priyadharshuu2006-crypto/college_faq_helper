@@ -22,17 +22,9 @@ Login, student records, fee payment, voice, regional languages.
 Free tools only. No personal data. Made-up or approved FAQ text only.
 
 Approved by: ____________   Date: ______
-# Units of work and bolts
 
-| Unit | What it builds | Requirements | Day | Done when |
-|------|----------------|--------------|-----|-----------|
-| U1   | Web page and input checks, health page | R1, R6 | 17 | Pass tests R1, R6 |
-| U2   | Find the right FAQ section | R2 | 18 | Search tests pass |
-| U3   | AI answer from that section only | R2, R5 | 19 | Answer shows source |
-| U4   | Unknown, AI failure and limits | R3, R4 | 20 | Pass tests R3, R4 |
+## User Interview Findings
 
-A bolt is one short work cycle: plan, build, test, review, save.
-Order matters: U1, then U2, U3, U4. Do not start a unit until the one
-before it passes.
-
-Approved by: ____________   Date: ______
+1. Students need quick information about library timings.
+2. Students ask friends about bus pass applications.
+3. Students find it difficult to get college information in one place.
