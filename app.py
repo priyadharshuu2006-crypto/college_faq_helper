@@ -42,7 +42,9 @@ def api_ask():
 @app.get("/health")
 def health():
     return jsonify(status="ok")
-
+@app.route("/about")
+def about():
+    return "Welcome to About Page!"
 
 if __name__ == "__main__":
     app.run(debug=True)
